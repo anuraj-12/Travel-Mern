@@ -1,0 +1,121 @@
+.Login-section{
+  background-color: rgb(9, 75, 145);
+  padding: 4rem 2rem; 
+  width: 300px;
+  margin: 5rem auto;
+  border-radius: 10px;
+    display: flex;
+    justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.para-login{
+  color: whitesmoke;
+  font-size: 16px;
+  text-align: center;
+
+}
+
+.navlink-login{
+  color: rgb(226, 195, 18);
+}
+.login-form{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.password{
+  position: relative;
+}
+.spna-login{
+  position: absolute;
+  right: 5px;
+  transform: translateY(7px);
+  cursor: pointer;
+}
+
+.passwords , .email{
+  width: 220px;
+  border-radius: 5px;
+  padding: 5px 2px;
+  outline: none;
+}
+
+ .username {
+  width: 220px;
+  border-radius: 5px;
+  padding: 5px 2px;
+  outline: none;
+}
+
+.login-head{
+  text-align: center;
+  font-size: 20px;
+  color: whitesmoke;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+.forgot{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+}
+.paras-login{
+  color: whitesmoke;
+}
+.text-forget{
+  font-size: 14px;
+  text-align: end;
+  color: brown;
+  color: whitesmoke;
+}
+label{
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.button-login{
+  padding: 8px 80px;
+  background-color: rgb(203, 137, 13);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: whitesmoke;
+  margin: 10px 0px;
+
+}
+
+.button-reset{
+    padding: 15px 50px;
+  background-color: rgb(203, 137, 13);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: whitesmoke;
+  margin: 10px 0px;
+
+}
+.google-login{
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 40px;
+  font-size: 14px;
+  cursor: pointer;
+   border: none;
+   color: whitesmoke;
+}
+.icon{
+  font-size: 20px;
+ 
+
+}
+

@@ -1,0 +1,103 @@
+.hero-section{
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  padding: 8rem 8rem;
+
+}
+.detalis{
+  width: 40%;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.span-user{
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: rgb(39, 58, 60);
+}
+.hero-head{
+  color: rgb(192, 94, 14);
+  font-size: 50px;
+  line-height: 70px;
+  font-weight: 800;
+}
+.para-hero{
+  font-size: 18px;
+  font-weight: 400;
+
+}
+.buttons{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+
+}
+
+.button-hero{
+  background-color: rgb(165, 85, 42);
+  padding: 8px 20px;
+  border-radius: 10px;
+  color: whitesmoke;
+}
+
+
+@media (max-width:1024px) {
+
+  .hero-section{
+  padding: 8rem 2rem;
+
+}
+}
+
+@media (max-width:768px) {
+  .hero-section{
+  flex-direction: column;
+  padding: 2rem 4rem;
+  gap: 2rem;
+
+}
+.detalis{
+  width: 100%;
+  gap: 20px;
+
+}
+.hero-head{
+  font-size: 40px;
+  line-height: 50px;
+
+}
+
+.buttons{
+  display: flex;
+  gap: 15px;
+
+}
+
+}
+@media (max-width:480px) {
+  .hero-section{
+  flex-direction: column;
+  padding: 2rem 2rem;
+  gap: 2rem;
+
+}
+.detalis{
+  width: 100%;
+  gap: 20px;
+
+}
+.hero-head{
+  font-size: 40px;
+  line-height: 40px;
+
+}
+
+.buttons{
+  display: flex;
+  gap: 15px;
+
+}
+
+}

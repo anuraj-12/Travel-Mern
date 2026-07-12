@@ -1,0 +1,29 @@
+header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 0px ;
+  background-color: whitesmoke;
+  position: sticky;
+  top: 0;
+ 
+}
+
+nav{
+  display: flex;
+  gap: 50px;
+}
+.text{
+  color: rgb(21, 37, 48);
+  font-family:sans-serif;
+  font-size: 14px;
+}
+.active{
+  color: rgb(202, 63, 8);
+}
+
+.logo{
+  font-size: 20px;
+  font-family: monospace;
+  color: brown;
+}
